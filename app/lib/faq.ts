@@ -8,7 +8,7 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Ile kosztuje IPTV Polska?",
-    a: "Plany IPTV Telewizja kosztują €15 za 1 miesiąc, €35 za 3 miesiące, €45 za 6 miesięcy, €60 za 12 miesięcy i €110 za 24 miesiące (€4,58 miesięcznie). To jednorazowa płatność bez automatycznego odnawiania. Cena obejmuje 1 urządzenie — za dopłatą możesz oglądać na maksymalnie 4 urządzeniach jednocześnie.",
+    a: "Plany IPTV Telewizja kosztują €15 za 1 miesiąc, €32 za 3 miesiące, €42 za 6 miesięcy, €62 za 12 miesięcy i €110 za 24 miesiące (€4,58 miesięcznie). To jednorazowa płatność bez automatycznego odnawiania. Cena obejmuje 1 urządzenie — za dopłatą możesz oglądać na maksymalnie 4 urządzeniach jednocześnie.",
   },
   {
     q: "Czy jest darmowy test IPTV?",
@@ -28,7 +28,7 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Ile urządzeń mogę używać jednocześnie?",
-    a: "Cena podstawowa każdego planu obejmuje 1 połączenie. Za dopłatą możesz mieć do 4 jednoczesnych połączeń — wybierz liczbę urządzeń w cenniku, a cena zaktualizuje się automatycznie. Każde połączenie może być na innym urządzeniu.",
+    a: "Cena podstawowa każdego planu obejmuje 1 połączenie. Za dopłatą możesz mieć do 5 jednoczesnych połączeń — wybierz liczbę urządzeń w cenniku, a cena zaktualizuje się automatycznie. Każde połączenie może być na innym urządzeniu.",
   },
   {
     q: "Czy występują zacięcia lub zamrażanie obrazu?",

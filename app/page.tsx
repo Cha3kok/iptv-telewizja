@@ -120,10 +120,10 @@ export default function Home() {
       <JsonLd data={homeSchema} />
       <Navbar />
       <Hero />
+      <Pricing />
       <ChannelMarquee />
       <IptvPolskaIntro />
       <Features />
-      <Pricing />
       <Devices />
       <Setup />
       <Testimonials />

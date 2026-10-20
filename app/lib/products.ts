@@ -109,16 +109,16 @@ export const products: Product[] = [
   {
     slug: "3-miesiace-iptv-telewizja",
     name: "3 Miesiące IPTV Telewizja",
-    price: 35,
+    price: 32,
     period: "jednorazowa płatność",
     highlight: false,
-    metaTitle: "3 Miesiące IPTV Polska — €35 | €11,67 miesięcznie",
+    metaTitle: "3 Miesiące IPTV Polska — €32 | €10,67 miesięcznie",
     metaDescription:
-      "3 miesiące IPTV Polska za €35 (€11,67 miesięcznie): 50 000+ kanałów, 4K, 7-dniowy catch-up. Bez umowy i automatycznego odnawiania. Test 3h gratis.",
-    h1: "3 Miesiące IPTV Telewizja — €35 jednorazowa płatność",
+      "3 miesiące IPTV Polska za €32 (€10,67 miesięcznie): 50 000+ kanałów, 4K, 7-dniowy catch-up. Bez umowy i automatycznego odnawiania. Test 3h gratis.",
+    h1: "3 Miesiące IPTV Telewizja — €32 jednorazowa płatność",
     heroSubtitle:
-      "Trzy miesiące premium IPTV Telewizja za zaledwie €35 — oszczędzasz €10 vs plan miesięczny. Idealny dla okazjonalnych widzów, którzy chcą niezawodnego dostępu bez kosztów długoterminowej subskrypcji.",
-    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 3 Miesiące IPTV Telewizja (€35)",
+      "Trzy miesiące premium IPTV Telewizja za zaledwie €32 — oszczędzasz €13 vs plan miesięczny. Idealny dla okazjonalnych widzów, którzy chcą niezawodnego dostępu bez kosztów długoterminowej subskrypcji.",
+    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 3 Miesiące IPTV Telewizja (€32)",
     whoIsItFor: [
       {
         title: "Okazjonalni widzowie telewizji",
@@ -139,11 +139,11 @@ export const products: Product[] = [
     faq: [
       {
         q: "Ile oszczędzam na planie 3-miesięcznym vs miesięczny?",
-        a: "Przy €35 za 3 miesiące płacisz nieco poniżej €11,67 miesięcznie. Porównaj to z planem miesięcznym za €15 — oszczędzasz €10 w tym samym okresie.",
+        a: "Przy €32 za 3 miesiące płacisz €10,67 miesięcznie. Porównaj to z planem miesięcznym za €15 — oszczędzasz €13 w tym samym okresie.",
       },
       {
         q: "Czy kilka osób w moim domu może korzystać z tej samej subskrypcji?",
-        a: "Tak. Cena podstawowa obejmuje 1 połączenie, a za dopłatą możesz mieć do 4 jednoczesnych połączeń. Możesz oglądać na telewizorze, partner na tablecie, a dzieci na telefonie — wszystko jednocześnie, z tej samej subskrypcji.",
+        a: "Tak. Cena podstawowa obejmuje 1 połączenie, a za dopłatą możesz mieć do 5 jednoczesnych połączeń. Możesz oglądać na telewizorze, partner na tablecie, a dzieci na telefonie — wszystko jednocześnie, z tej samej subskrypcji.",
       },
       {
         q: "Czy po 3 miesiącach stracę dostęp lub zostanę automatycznie obciążony?",
@@ -178,22 +178,22 @@ export const products: Product[] = [
   {
     slug: "6-miesiecy-iptv-telewizja",
     name: "6 Miesięcy IPTV Telewizja",
-    price: 45,
+    price: 42,
     period: "jednorazowa płatność",
     badge: "Najpopularniejszy",
     highlight: true,
-    metaTitle: "6 Miesięcy IPTV Polska — €45 | Najpopularniejszy plan",
+    metaTitle: "6 Miesięcy IPTV Polska — €42 | Najpopularniejszy plan",
     metaDescription:
-      "6 miesięcy IPTV Polska za €45 — tylko €7,50 miesięcznie. Najpopularniejszy plan: 50 000+ kanałów, 4K, 7-dniowy catch-up, bez umowy. Test 3h gratis.",
-    h1: "6 Miesięcy IPTV Telewizja — €45 jednorazowa płatność",
+      "6 miesięcy IPTV Polska za €42 — tylko €7 miesięcznie. Najpopularniejszy plan: 50 000+ kanałów, 4K, 7-dniowy catch-up, bez umowy. Test 3h gratis.",
+    h1: "6 Miesięcy IPTV Telewizja — €42 jednorazowa płatność",
     heroSubtitle:
-      "Nasz najpopularniejszy plan z dobrego powodu. Sześć miesięcy premium IPTV Telewizja za zaledwie €45 — to €7,50 miesięcznie. Idealny balans oszczędności i elastyczności dla regularnych widzów.",
-    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 6 Miesięcy IPTV Telewizja (€45)",
+      "Nasz najpopularniejszy plan z dobrego powodu. Sześć miesięcy premium IPTV Telewizja za zaledwie €42 — to €7 miesięcznie. Idealny balans oszczędności i elastyczności dla regularnych widzów.",
+    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 6 Miesięcy IPTV Telewizja (€42)",
     whoIsItFor: [
       {
         title: "Regularni widzowie telewizji",
         description:
-          "Oglądasz telewizję większość wieczorów i weekendów. Chcesz niezawodnego dostępu do polskich kanałów, sportu i rozrywki bez płacenia cen kablówki. Przy €7,50/miesiąc plan 6-miesięczny to idealne miejsce — świetne oszczędności, nadal wystarczająco elastyczny.",
+          "Oglądasz telewizję większość wieczorów i weekendów. Chcesz niezawodnego dostępu do polskich kanałów, sportu i rozrywki bez płacenia cen kablówki. Przy €7/miesiąc plan 6-miesięczny to idealne miejsce — świetne oszczędności, nadal wystarczająco elastyczny.",
       },
       {
         title: "Kibice śledzący sezon sportowy",
@@ -209,7 +209,7 @@ export const products: Product[] = [
     faq: [
       {
         q: "Dlaczego plan 6-miesięczny jest najpopularniejszy?",
-        a: "Oferuje najlepszy balans oszczędności i elastyczności. Przy €7,50 miesięcznie oszczędzasz 50% vs plan miesięczny, ale nie zobowiązujesz się na cały rok z góry. Większość klientów, którzy go wypróbują, albo odnawia na kolejne 6 miesięcy, albo przechodzi na plan 12-miesięczny.",
+        a: "Oferuje najlepszy balans oszczędności i elastyczności. Przy €7 miesięcznie oszczędzasz 53% vs plan miesięczny, ale nie zobowiązujesz się na cały rok z góry. Większość klientów, którzy go wypróbują, albo odnawia na kolejne 6 miesięcy, albo przechodzi na plan 12-miesięczny.",
       },
       {
         q: "Czy plan 6-miesięczny obsługuje streaming 4K?",
@@ -225,7 +225,7 @@ export const products: Product[] = [
       },
       {
         q: "Co zrobić, jeśli chcę dodać drugie połączenie urządzenia?",
-        a: "Cena podstawowa obejmuje 1 połączenie. Za dopłatą możesz mieć do 4 jednoczesnych połączeń — wybierz liczbę urządzeń w cenniku lub daj nam znać przy subskrypcji, a skonfigurujemy ją dla potrzebnej liczby ekranów.",
+        a: "Cena podstawowa obejmuje 1 połączenie. Za dopłatą możesz mieć do 5 jednoczesnych połączeń — wybierz liczbę urządzeń w cenniku lub daj nam znać przy subskrypcji, a skonfigurujemy ją dla potrzebnej liczby ekranów.",
       },
     ],
     testimonials: [
@@ -252,21 +252,21 @@ export const products: Product[] = [
   {
     slug: "12-miesiecy-iptv-telewizja",
     name: "12 Miesięcy IPTV Telewizja",
-    price: 60,
+    price: 62,
     period: "jednorazowa płatność",
     highlight: false,
-    metaTitle: "12 Miesięcy IPTV Polska — €60 | Tylko €5 miesięcznie",
+    metaTitle: "12 Miesięcy IPTV Polska — €62 | Tylko €5,17 miesięcznie",
     metaDescription:
-      "12 miesięcy IPTV Polska za €60 — €5 miesięcznie. Cały rok 50 000+ kanałów, streaming 4K i 7-dniowy catch-up. Bez umowy, darmowy test 3h.",
-    h1: "12 Miesięcy IPTV Telewizja — €60 jednorazowa płatność",
+      "12 miesięcy IPTV Polska za €62 — €5,17 miesięcznie. Cały rok 50 000+ kanałów, streaming 4K i 7-dniowy catch-up. Bez umowy, darmowy test 3h.",
+    h1: "12 Miesięcy IPTV Telewizja — €62 jednorazowa płatność",
     heroSubtitle:
-      "Pełny rok premium IPTV Telewizja za zaledwie €60. Przy €5 miesięcznie, to plan dla widzów, którzy wiedzą, że pokochali IPTV i chcą gwarantowanego dostępu przez cały rok.",
-    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 12 Miesięcy IPTV Telewizja (€60)",
+      "Pełny rok premium IPTV Telewizja za zaledwie €62. Przy €5,17 miesięcznie, to plan dla widzów, którzy wiedzą, że pokochali IPTV i chcą gwarantowanego dostępu przez cały rok.",
+    whatsappMessage: "iptvtelewizja.com - Chciałbym subskrybować plan 12 Miesięcy IPTV Telewizja (€62)",
     whoIsItFor: [
       {
         title: "Zaangażowane gospodarstwa domowe",
         description:
-          "Ty i Twoja rodzina oglądacie telewizję każdego dnia. Już próbowałeś IPTV i wiesz, że działa dla Ciebie. Plan 12-miesięczny daje Ci cały rok nieprzerwanego dostępu za zaledwie €60 — bez żadnej administracji przez 12 miesięcy.",
+          "Ty i Twoja rodzina oglądacie telewizję każdego dnia. Już próbowałeś IPTV i wiesz, że działa dla Ciebie. Plan 12-miesięczny daje Ci cały rok nieprzerwanego dostępu za zaledwie €62 — bez żadnej administracji przez 12 miesięcy.",
       },
       {
         title: "Zagorzali kibice sportowi",
@@ -276,13 +276,13 @@ export const products: Product[] = [
       {
         title: "Rodziny szukające najlepszej wartości",
         description:
-          "Dla rodzin z dziećmi subskrypcja przez cały rok za €5 miesięcznie jest znacznie tańsza niż jakikolwiek odpowiednik kablowy lub satelitarny. Kanały dziecięce, treści edukacyjne, filmy rodzinne i sport na żywo — wszystko objęte dla każdego członka rodziny przez cały rok.",
+          "Dla rodzin z dziećmi subskrypcja przez cały rok za €5,17 miesięcznie jest znacznie tańsza niż jakikolwiek odpowiednik kablowy lub satelitarny. Kanały dziecięce, treści edukacyjne, filmy rodzinne i sport na żywo — wszystko objęte dla każdego członka rodziny przez cały rok.",
       },
     ],
     faq: [
       {
-        q: "Czy €5/miesiąc to naprawdę całkowity koszt bez ukrytych opłat?",
-        a: "Tak. €60 to kompletny koszt — płacisz raz i uzyskujesz 365 dni dostępu. Brak opłaty konfiguracyjnej, brak kosztu sprzętu, brak opłaty instalacyjnej, brak ukrytych dodatków. To, co widzisz, to to, co płacisz.",
+        q: "Czy €5,17/miesiąc to naprawdę całkowity koszt bez ukrytych opłat?",
+        a: "Tak. €62 to kompletny koszt — płacisz raz i uzyskujesz 365 dni dostępu. Brak opłaty konfiguracyjnej, brak kosztu sprzętu, brak opłaty instalacyjnej, brak ukrytych dodatków. To, co widzisz, to to, co płacisz.",
       },
       {
         q: "Co się stanie, gdy moje 12 miesięcy wygaśnie?",
@@ -294,7 +294,7 @@ export const products: Product[] = [
       },
       {
         q: "Czy mogę udostępnić subskrypcję 12-miesięczną rodzinie?",
-        a: "Tak — za dopłatą plan obsługuje do 4 jednoczesnych połączeń. Całe Twoje gospodarstwo domowe może oglądać na różnych urządzeniach jednocześnie. Jedna subskrypcja, wiele ekranów.",
+        a: "Tak — za dopłatą plan obsługuje do 5 jednoczesnych połączeń. Całe Twoje gospodarstwo domowe może oglądać na różnych urządzeniach jednocześnie. Jedna subskrypcja, wiele ekranów.",
       },
       {
         q: "Jaka prędkość internetu jest potrzebna do niezawodnego dostępu przez 12 miesięcy?",
@@ -306,7 +306,7 @@ export const products: Product[] = [
         name: "Grzegorz P.",
         city: "Kraków",
         rating: 5,
-        text: "Jestem na planie 12-miesięcznym od dwóch lat z rzędu. Przy €5 miesięcznie nie mogę się uzasadnić powrotu do kablówki. Cały sezon piłkarski, boks, F1 — wszystko. Naprawdę najlepsza decyzja telewizyjna, jaką podjąłem.",
+        text: "Jestem na planie 12-miesięcznym od dwóch lat z rzędu. Przy €5,17 miesięcznie nie mogę się uzasadnić powrotu do kablówki. Cały sezon piłkarski, boks, F1 — wszystko. Naprawdę najlepsza decyzja telewizyjna, jaką podjąłem.",
       },
       {
         name: "Natalia A.",
@@ -318,7 +318,7 @@ export const products: Product[] = [
         name: "Robert C.",
         city: "Gdańsk",
         rating: 5,
-        text: "Wydawałem 180 zł miesięcznie na kablówkę. Teraz płacę €60 raz w roku. Te same kanały, lepsza jakość obrazu w 4K, i mam więcej treści. Przewodnik konfiguracji był świetny — miałem to działające na moim Samsung TV w kilka minut.",
+        text: "Wydawałem 180 zł miesięcznie na kablówkę. Teraz płacę €62 raz w roku. Te same kanały, lepsza jakość obrazu w 4K, i mam więcej treści. Przewodnik konfiguracji był świetny — miałem to działające na moim Samsung TV w kilka minut.",
       },
     ],
   },

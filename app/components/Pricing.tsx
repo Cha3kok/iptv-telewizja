@@ -7,9 +7,9 @@ import Reveal from "./ui/Reveal";
 import SectionHeading from "./ui/SectionHeading";
 import { whatsappLink } from "../lib/contact";
 
-type Devices = 1 | 2 | 3 | 4;
+type Devices = 1 | 2 | 3 | 4 | 5;
 
-const deviceOptions: Devices[] = [1, 2, 3, 4];
+const deviceOptions: Devices[] = [1, 2, 3, 4, 5];
 
 const plans: {
   name: string;
@@ -20,23 +20,23 @@ const plans: {
   badge?: string;
   highlight: boolean;
 }[] = [
-  { name: "1 Miesiąc", months: 1, slug: "1-miesiac-iptv-telewizja", devicePrices: { 1: 15, 2: 20, 3: 25, 4: 30 }, description: "Idealne na start", highlight: false },
-  { name: "3 Miesiące", months: 3, slug: "3-miesiace-iptv-telewizja", devicePrices: { 1: 35, 2: 45, 3: 55, 4: 65 }, description: "Dla regularnych widzów", highlight: false },
+  { name: "1 Miesiąc", months: 1, slug: "1-miesiac-iptv-telewizja", devicePrices: { 1: 15, 2: 24, 3: 35, 4: 45, 5: 55 }, description: "Idealne na start", highlight: false },
+  { name: "3 Miesiące", months: 3, slug: "3-miesiace-iptv-telewizja", devicePrices: { 1: 32, 2: 47, 3: 80, 4: 104, 5: 128 }, description: "Dla regularnych widzów", highlight: false },
   {
     name: "6 Miesięcy",
     months: 6,
     slug: "6-miesiecy-iptv-telewizja",
-    devicePrices: { 1: 45, 2: 60, 3: 75, 4: 90 },
+    devicePrices: { 1: 42, 2: 67, 3: 99, 4: 128, 5: 156 },
     badge: "Najpopularniejszy",
     description: "Najlepszy balans ceny i elastyczności",
     highlight: true,
   },
-  { name: "12 Miesięcy", months: 12, slug: "12-miesiecy-iptv-telewizja", devicePrices: { 1: 60, 2: 80, 3: 100, 4: 120 }, description: "Cały sezon sportowy", highlight: false },
+  { name: "12 Miesięcy", months: 12, slug: "12-miesiecy-iptv-telewizja", devicePrices: { 1: 62, 2: 94, 3: 150, 4: 194, 5: 238 }, description: "Cały sezon sportowy", highlight: false },
   {
     name: "24 Miesiące",
     months: 24,
     slug: "24-miesiace-iptv-telewizja",
-    devicePrices: { 1: 110, 2: 145, 3: 180, 4: 215 },
+    devicePrices: { 1: 110, 2: 199, 3: 297, 4: 384, 5: 471 },
     badge: "Najlepsza cena",
     description: "Ustaw i zapomnij na 2 lata",
     highlight: false,
@@ -61,7 +61,7 @@ const extras = [
   "Działa na każdym urządzeniu",
 ];
 
-const deviceLabel = (d: number) => (d === 1 ? "urządzenie" : "urządzenia");
+const deviceLabel = (d: number) => (d === 1 ? "urządzenie" : d >= 5 ? "urządzeń" : "urządzenia");
 const formatEuro = (n: number) => n.toLocaleString("pl-PL", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export default function Pricing() {
@@ -86,9 +86,9 @@ export default function Pricing() {
         {/* Device selector with sliding indicator */}
         <Reveal className="mb-14 flex flex-col items-center">
           <p className="mb-4 text-sm text-slate-400">Ile urządzeń jednocześnie?</p>
-          <div className="relative grid grid-cols-4 rounded-full border border-white/10 bg-card p-1" role="radiogroup" aria-label="Liczba urządzeń">
+          <div className="relative grid grid-cols-5 rounded-full border border-white/10 bg-card p-1" role="radiogroup" aria-label="Liczba urządzeń">
             <span
-              className="absolute inset-y-1 left-1 w-[calc((100%-0.5rem)/4)] rounded-full bg-gradient-to-r from-brand-600 to-accent-600 shadow-lg shadow-brand-600/30 transition-transform duration-300 ease-out"
+              className="absolute inset-y-1 left-1 w-[calc((100%-0.5rem)/5)] rounded-full bg-gradient-to-r from-brand-600 to-accent-600 shadow-lg shadow-brand-600/30 transition-transform duration-300 ease-out"
               style={{ transform: `translateX(${activeIndex * 100}%)` }}
               aria-hidden="true"
             />
@@ -114,7 +114,7 @@ export default function Pricing() {
             const price = plan.devicePrices[devices];
             const monthly = price / plan.months;
             const orderLink = whatsappLink(
-              `iptvtelewizja.com - ${plan.name} / ${devices} ${devices === 1 ? "Urządzenie" : "Urządzenia"} - €${price}`,
+              `iptvtelewizja.com - ${plan.name} / ${devices} ${deviceLabel(devices)} - €${price}`,
             );
             return (
               <Reveal key={plan.name} delay={i * 80} className="h-full">

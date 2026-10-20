@@ -87,18 +87,18 @@ const trustPoints = [
 
 const monthlyEquivalents: Record<string, string> = {
   "1-miesiac-iptv-telewizja": "€15,00/mies.",
-  "3-miesiace-iptv-telewizja": "€11,67/mies.",
-  "6-miesiecy-iptv-telewizja": "€7,50/mies.",
-  "12-miesiecy-iptv-telewizja": "€5,00/mies.",
+  "3-miesiace-iptv-telewizja": "€10,67/mies.",
+  "6-miesiecy-iptv-telewizja": "€7,00/mies.",
+  "12-miesiecy-iptv-telewizja": "€5,17/mies.",
   "24-miesiace-iptv-telewizja": "€4,58/mies.",
 };
 
 const devicesBySlug: Record<string, string> = {
-  "1-miesiac-iptv-telewizja": "1 (do 4 za dopłatą)",
-  "3-miesiace-iptv-telewizja": "1 (do 4 za dopłatą)",
-  "6-miesiecy-iptv-telewizja": "1 (do 4 za dopłatą)",
-  "12-miesiecy-iptv-telewizja": "1 (do 4 za dopłatą)",
-  "24-miesiace-iptv-telewizja": "1 (do 4 za dopłatą)",
+  "1-miesiac-iptv-telewizja": "1 (do 5 za dopłatą)",
+  "3-miesiace-iptv-telewizja": "1 (do 5 za dopłatą)",
+  "6-miesiecy-iptv-telewizja": "1 (do 5 za dopłatą)",
+  "12-miesiecy-iptv-telewizja": "1 (do 5 za dopłatą)",
+  "24-miesiace-iptv-telewizja": "1 (do 5 za dopłatą)",
 };
 
 export default function ProductCatalogPage() {

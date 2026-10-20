@@ -44,7 +44,7 @@ const whatsIncluded = [
   "Przewodnik EPG",
   "Technologia Anti-Freeze™",
   "Automatyczne aktualizacje",
-  "1 urządzenie w cenie (do 4 za dopłatą)",
+  "1 urządzenie w cenie (do 5 za dopłatą)",
   "Wsparcie 24/7",
   "Bezpłatna pomoc w konfiguracji",
   "Kompatybilny z VPN",
