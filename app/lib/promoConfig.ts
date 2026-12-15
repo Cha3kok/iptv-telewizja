@@ -5,4 +5,6 @@ export const PROMO = {
   endsLabel: "31 grudnia",
   // months of the plan -> free bonus months
   bonus: { 6: 1, 12: 3 } as Record<number, number>,
+  // Promo price = normal price x multiplier (1 device: 6 mo 42 -> 49, 12 mo 62 -> 71)
+  priceMultiplier: { 6: 49 / 42, 12: 71 / 62 } as Record<number, number>,
 };

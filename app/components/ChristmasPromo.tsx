@@ -219,10 +219,10 @@ export default function ChristmasPromo() {
             <h2 className="mt-2 text-3xl font-extrabold leading-tight text-white">
               12 miesięcy <span className="text-(--x3)">+ 3 gratis</span>
             </h2>
-            <p className="mt-1 text-slate-300">15 miesięcy za <b className="text-white">€62</b> — tylko €4,13 / mies.</p>
+            <p className="mt-1 text-slate-300">15 miesięcy za <b className="text-white">€71</b> — tylko €4,73 / mies.</p>
 
             <div className="mt-4 xmas-box rounded-2xl px-4 py-2 text-sm">
-              lub <b>6 mies. + 1 gratis</b> za €42
+              lub <b>6 mies. + 1 gratis</b> za €49
             </div>
 
             <p className="mt-4 text-xs text-slate-400">

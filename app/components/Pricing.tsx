@@ -128,8 +128,9 @@ export default function Pricing() {
         {/* Plans */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-stretch">
           {plans.map((plan, i) => {
-            const price = plan.devicePrices[devices];
             const bonus = promo ? PROMO.bonus[plan.months] ?? 0 : 0;
+            const basePrice = plan.devicePrices[devices];
+            const price = bonus ? Math.round(basePrice * (PROMO.priceMultiplier[plan.months] ?? 1)) : basePrice;
             const monthly = price / (plan.months + bonus);
             const orderLink = whatsappLink(
               `iptvtelewizja.com - ${plan.name}${bonus ? ` + ${bonus} mies. gratis (oferta świąteczna)` : ""} / ${devices} ${deviceLabel(devices)} - €${price}`,
