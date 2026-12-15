@@ -130,10 +130,15 @@ export default function Pricing() {
           {plans.map((plan, i) => {
             const bonus = promo ? PROMO.bonus[plan.months] ?? 0 : 0;
             const basePrice = plan.devicePrices[devices];
-            const price = bonus ? Math.round(basePrice * (PROMO.priceMultiplier[plan.months] ?? 1)) : basePrice;
+            const cut = promo ? PROMO.discount[plan.months] : undefined;
+            const price = bonus
+              ? Math.round(basePrice * (PROMO.priceMultiplier[plan.months] ?? 1))
+              : cut
+                ? Math.round(basePrice * cut)
+                : basePrice;
             const monthly = price / (plan.months + bonus);
             const orderLink = whatsappLink(
-              `iptvtelewizja.com - ${plan.name}${bonus ? ` + ${bonus} mies. gratis (oferta świąteczna)` : ""} / ${devices} ${deviceLabel(devices)} - €${price}`,
+              `iptvtelewizja.com - ${plan.name}${cut ? " (oferta świąteczna)" : ""}${bonus ? ` + ${bonus} mies. gratis (oferta świąteczna)` : ""} / ${devices} ${deviceLabel(devices)} - €${price}`,
             );
             return (
               <Reveal key={plan.name} delay={i * 80} className="h-full">
@@ -144,6 +149,11 @@ export default function Pricing() {
                       : "border border-white/[0.07] bg-card/80 hover:border-white/15"
                   }`}
                 >
+                  {cut && (
+                    <span className="xmas-ribbon absolute -right-2 -top-3 z-10 rotate-3 rounded-full px-3 py-1 text-[11px] font-extrabold text-white ring-2 ring-(--x3)">
+                      <span className="xmas-gift">🎁</span> OFERTA ŚWIĄTECZNA
+                    </span>
+                  )}
                   {bonus > 0 && (
                     <span className="xmas-ribbon absolute -right-2 -top-3 z-10 rotate-3 rounded-full px-3 py-1 text-[11px] font-extrabold text-white ring-2 ring-(--x3)">
                       <span className="xmas-gift">🎁</span> +{bonus} {bonus === 1 ? "MIESIĄC" : "MIESIĄCE"} GRATIS
@@ -171,6 +181,7 @@ export default function Pricing() {
                     <span key={`${plan.name}-${price}`} className="animate-fade-up text-4xl font-extrabold tracking-tight text-white">
                       €{price}
                     </span>
+                    {cut && <span className="text-lg font-semibold text-slate-500 line-through">€{basePrice}</span>}
                   </div>
                   <p className="mt-1 text-xs text-slate-400">
                     {bonus > 0
