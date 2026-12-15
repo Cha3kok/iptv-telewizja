@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { Analytics } from '@vercel/analytics/next';
 import { OG_IMAGE, SITE_URL } from "./lib/site";
+import { PROMO } from "./lib/promoConfig";
+import ChristmasPromo from "./components/ChristmasPromo";
 import "./globals.css";
 
 // latin-ext carries the Polish letters (ą, ę, ł, ś, ż …).
@@ -65,9 +67,19 @@ export default function RootLayout({
     <html
       lang="pl"
       className={`${jakarta.variable} h-full antialiased dark`}
+      suppressHydrationWarning
     >
+      <head>
+        {/* Christmas colour theme, applied before first paint (no flash). Visual only. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(${PROMO.enabled}&&Date.now()<${new Date(PROMO.endsAt).getTime()}){document.documentElement.dataset.xmas='a'}}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-ink text-slate-200">
         {children}
+        <ChristmasPromo />
         <Analytics />
       </body>
     </html>
