@@ -73,7 +73,7 @@ export default function RootLayout({
         {/* Christmas colour theme, applied before first paint (no flash). Visual only. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(${PROMO.enabled}&&Date.now()<${new Date(PROMO.endsAt).getTime()}){var q=new URLSearchParams(location.search).get('xmas'),t=q||localStorage.getItem('xmas-theme')||'a';if(/^[abc]$/.test(t))document.documentElement.dataset.xmas=t}}catch(e){}`,
+            __html: `try{if(${PROMO.enabled}&&Date.now()<${new Date(PROMO.endsAt).getTime()}){document.documentElement.dataset.xmas='a'}}catch(e){}`,
           }}
         />
       </head>

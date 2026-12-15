@@ -87,21 +87,15 @@ export default function ChristmasPromo() {
   const pathname = usePathname();
   const left = useCountdown();
   const [banner, setBanner] = useState(true);
-  const [theme, setTheme] = useState("a");
+  const theme = "a";
 
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get("xmas");
-    const t = q ?? localStorage.getItem("xmas-theme") ?? "a";
-    if (["a", "b", "c"].includes(t)) setTheme(t);
-  }, []);
   useEffect(() => {
     if (!active) {
       delete document.documentElement.dataset.xmas;
       return;
     }
     document.documentElement.dataset.xmas = theme;
-    localStorage.setItem("xmas-theme", theme);
-  }, [theme, active]);
+  }, [active]);
   const [popup, setPopup] = useState(false);
 
   useEffect(() => {
@@ -160,16 +154,6 @@ export default function ChristmasPromo() {
   return (
     <>
       <Snow />
-
-      {/* TEMPORARY colour preview switcher — remove before going live */}
-      <div className="fixed bottom-4 left-4 z-[80] flex items-center gap-1 rounded-full border border-white/20 bg-black/80 p-1 text-xs font-bold text-white backdrop-blur">
-        <span className="px-2 text-[10px] uppercase text-slate-400">Kolory</span>
-        {[["a", "A Classic"], ["b", "B Red+Gold"], ["c", "C Ice"]].map(([k, label]) => (
-          <button key={k} onClick={() => setTheme(k)} className={`rounded-full px-3 py-1.5 ${theme === k ? "bg-white text-black" : "hover:bg-white/15"}`}>
-            {label}
-          </button>
-        ))}
-      </div>
 
       {banner && (
         <div className="fixed inset-x-0 top-0 z-[60] flex h-10 items-center justify-center gap-2 xmas-banner px-10 text-center text-[11px] font-semibold text-white shadow-lg sm:text-sm">
