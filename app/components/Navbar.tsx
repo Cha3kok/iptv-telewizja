@@ -30,7 +30,7 @@ export default function Navbar() {
     href === "/" ? pathname === "/" : !href.includes("#") && pathname.startsWith(href);
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 pt-3">
+    <header className="fixed inset-x-0 z-50 px-3 sm:px-6 pt-3" style={{ top: "var(--promo-h, 0px)" }}>
       <nav
         className={`mx-auto max-w-7xl rounded-2xl border transition-all duration-500 ${
           scrolled || open
